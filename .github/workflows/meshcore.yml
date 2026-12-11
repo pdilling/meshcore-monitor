@@ -1,0 +1,177 @@
+
+name: MeshCore Monitor
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: meshcore-monitor
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Fetch CoreScope data
+        shell: bash
+        run: |
+          python3 <<'PY'
+          import json
+          import re
+          import time
+          import urllib.request
+          import urllib.parse
+          from pathlib import Path
+          from datetime import datetime, timezone
+
+          BASE = "https://corescope.eth0.no"
+
+          NODES = {
+              "0e76": ("NO-1708 Buraasen", "0e76442b", "030a9ed9"),
+              "5f94": ("NO-1667 Nylendeskogen", "5f94a697", "0553b69b"),
+              "72ab": ("NO-1667 Nylende", "72abd515", "652c5198"),
+              "d4ea": ("NO-1765 Vammen", "d4eadaf5", "c93f6393"),
+              "7810": ("NO-1640 Gylleraas", "78109e34", "9ea7088a")
+          }
+
+          KNOWN_KEYS = {
+              "0e76": "0e76442b9f2aa9db827fa35ebb052468c45d3338c553b2e8d9d07362030a9ed9",
+              "5f94": "5f94a6973c2d40dfc1055182e8c86a3a5db63ea583c9d1279d01e97a0553b69b"
+          }
+
+          def fetch(path):
+              url = BASE + path
+              req = urllib.request.Request(
+                  url,
+                  headers={
+                      "User-Agent": "MeshCore-Monitor/1.0",
+                      "Accept": "application/json"
+                  }
+              )
+              with urllib.request.urlopen(req, timeout=45) as response:
+                  data = json.load(response)
+              if not isinstance(data, dict) or "error" in data:
+                  raise ValueError("Unexpected API response")
+              return data
+
+          now = datetime.now(timezone.utc)
+
+          result = {
+              "timestamp": now.isoformat(),
+              "source": BASE,
+              "window_days": 1,
+              "nodes": {}
+          }
+
+          for prefix, (name, start, end) in NODES.items():
+              print(f"Collecting {name} ({prefix})", flush=True)
+
+              entry = {
+                  "name": name,
+                  "prefix": prefix,
+                  "status": "unavailable",
+                  "public_key": None,
+                  "reach": None
+              }
+
+              try:
+                  search = fetch(
+                      "/api/nodes/search?q=" + start
+                  )
+
+                  matches = [
+                      n for n in search["nodes"]
+                      if re.fullmatch(
+                          r"[0-9a-f]{64}",
+                          n.get("public_key", "").lower()
+                      )
+                      and n["public_key"].lower().startswith(start)
+                      and n["public_key"].lower().endswith(end)
+                      and n.get("name", "").rstrip(" ☀️") == name
+                      and (
+                          prefix not in KNOWN_KEYS
+                          or n["public_key"].lower() == KNOWN_KEYS[prefix]
+                      )
+                  ]
+
+                  if len(matches) != 1:
+                      raise ValueError("Node identity not verified")
+
+                  key = matches[0]["public_key"].lower()
+                  entry["public_key"] = key
+
+                  reach = fetch(
+                      f"/api/nodes/{key}/reach?days=1"
+                  )
+
+                  if reach.get("node", {}).get("pubkey", "").lower() != key:
+                      raise ValueError("Reach identity mismatch")
+
+                  if not isinstance(reach.get("links"), list):
+                      raise ValueError("Missing reach links")
+
+                  entry["reach"] = reach
+                  entry["status"] = (
+                      "ok" if reach.get("reliable_tokens")
+                      else "unidentifiable_paths"
+                  )
+
+                  print(f"{name}: {entry['status']}")
+
+              except Exception as error:
+                  entry["error"] = str(error)
+                  print(f"{name}: {error}", flush=True)
+
+              entry["checked_at"] = datetime.now(
+                  timezone.utc
+              ).isoformat()
+
+              result["nodes"][prefix] = entry
+              time.sleep(3)
+
+          folder = Path("data")
+          history = folder / "history"
+          history.mkdir(parents=True, exist_ok=True)
+
+          stamp = now.strftime("%Y-%m-%d_%H-%M-%SZ")
+          content = json.dumps(
+              result, indent=2, ensure_ascii=False
+          )
+
+          (folder / "latest.json").write_text(
+              content, encoding="utf-8"
+          )
+
+          (history / f"{stamp}.json").write_text(
+              content, encoding="utf-8"
+          )
+
+          index = sorted(
+              p.name for p in history.glob("*.json")
+          )[-48:]
+
+          (folder / "index.json").write_text(
+              json.dumps(index, indent=2)
+          )
+
+          PY
+
+      - name: Publish data
+        run: |
+          git config user.name "MeshCore Monitor"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/
+          if ! git diff --cached --quiet; then
+            git commit -m "MeshCore measurement update"
+            git push
+          fi
