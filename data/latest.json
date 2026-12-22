@@ -1,5 +1,5 @@
 {
-  "timestamp": "2026-12-22T08:58:17.213454+00:00",
+  "timestamp": "2026-12-22T16:50:49.333965+00:00",
   "source": "https://corescope.eth0.no",
   "window_days": 1,
   "nodes": {
@@ -19,7 +19,7 @@
         },
         "window": {
           "days": 1,
-          "since": "2026-12-21T08:58:18Z"
+          "since": "2026-12-21T16:50:50Z"
         },
         "reliable_tokens": [
           "0E76",
@@ -27,9 +27,9 @@
         ],
         "importance": {
           "neighbor_degree": 14,
-          "degree_rank": 57,
-          "nodes_with_edges": 787,
-          "relay_observations": 1037,
+          "degree_rank": 62,
+          "nodes_with_edges": 806,
+          "relay_observations": 1502,
           "bidirectional_links": 13,
           "direct_observers": 1
         },
@@ -37,8 +37,8 @@
           {
             "pubkey": "725c416c7968ce6fdfbef5483eeffbc956edcaf3457ecd3373e1cf27fdeabe44",
             "name": "unicus",
-            "count": 56,
-            "avg_snr": -10.276785714285714,
+            "count": 42,
+            "avg_snr": -10.339285714285714,
             "lat": null,
             "lon": null,
             "distance_km": null
@@ -49,13 +49,13 @@
             "pubkey": "1b7832a1779d2c6c83ff472a0820d9818898634af050cdbab8c9b28211468df2",
             "name": "NO-3243 Vardås",
             "role": "repeater",
-            "lat": 59.234472,
-            "lon": 10.082282,
-            "we_hear": 332,
-            "they_hear": 110,
-            "bottleneck": 110,
+            "lat": 59.234493,
+            "lon": 10.082245,
+            "we_hear": 352,
+            "they_hear": 112,
+            "bottleneck": 112,
             "bidir": true,
-            "distance_km": 62.222579724174714
+            "distance_km": 62.22401751764152
           },
           {
             "pubkey": "c465da2fa9f47c7d08f606592d9de676e946ae478debf041806671049d0bf7cb",
@@ -64,8 +64,8 @@
             "lat": 59.085528,
             "lon": 10.82969,
             "we_hear": 284,
-            "they_hear": 56,
-            "bottleneck": 56,
+            "they_hear": 63,
+            "bottleneck": 63,
             "bidir": true,
             "distance_km": 36.652520192171096
           },
@@ -75,9 +75,9 @@
             "role": "repeater",
             "lat": 59.233395,
             "lon": 10.024039,
-            "we_hear": 48,
-            "they_hear": 50,
-            "bottleneck": 48,
+            "we_hear": 58,
+            "they_hear": 164,
+            "bottleneck": 58,
             "bidir": true,
             "distance_km": 65.45977460112212
           },
@@ -87,23 +87,11 @@
             "role": "repeater",
             "lat": 59.250546,
             "lon": 10.470672,
-            "we_hear": 27,
-            "they_hear": 120,
-            "bottleneck": 27,
+            "we_hear": 33,
+            "they_hear": 206,
+            "bottleneck": 33,
             "bidir": true,
             "distance_km": 40.585471613384
-          },
-          {
-            "pubkey": "5f94a6973c2d40dfc1055182e8c86a3a5db63ea583c9d1279d01e97a0553b69b",
-            "name": "NO-1667 Nylendeskogen ",
-            "role": "repeater",
-            "lat": 59.296912,
-            "lon": 10.963769,
-            "we_hear": 53,
-            "they_hear": 20,
-            "bottleneck": 20,
-            "bidir": true,
-            "distance_km": 13.293503907647272
           },
           {
             "pubkey": "bb3bc64f66f125e506f2558b455cc2dee14f0a6b87c28847920f02b327c58110",
@@ -111,11 +99,35 @@
             "role": "repeater",
             "lat": 59.353599,
             "lon": 9.990799,
-            "we_hear": 60,
-            "they_hear": 18,
-            "bottleneck": 18,
+            "we_hear": 79,
+            "they_hear": 28,
+            "bottleneck": 28,
             "bidir": true,
             "distance_km": 65.3946526576841
+          },
+          {
+            "pubkey": "fe3ef66e61c788f37f7ed6297dbe305df90663aab33f312f564c36c2d9952674",
+            "name": "NO-3216 Hjertåstoppen",
+            "role": "repeater",
+            "lat": 59.164016,
+            "lon": 10.226473,
+            "we_hear": 25,
+            "they_hear": 68,
+            "bottleneck": 25,
+            "bidir": true,
+            "distance_km": 57.101583329735924
+          },
+          {
+            "pubkey": "5f94a6973c2d40dfc1055182e8c86a3a5db63ea583c9d1279d01e97a0553b69b",
+            "name": "NO-1667 Nylendeskogen ",
+            "role": "repeater",
+            "lat": 59.296912,
+            "lon": 10.963769,
+            "we_hear": 50,
+            "they_hear": 20,
+            "bottleneck": 20,
+            "bidir": true,
+            "distance_km": 13.293503907647272
           },
           {
             "pubkey": "78109e34ab09bb365b955be58af41c8af54907f38765530ddcd0e2989ea7088a",
@@ -123,11 +135,23 @@
             "role": "repeater",
             "lat": 59.332949,
             "lon": 10.941655,
-            "we_hear": 7,
-            "they_hear": 23,
-            "bottleneck": 7,
+            "we_hear": 14,
+            "they_hear": 96,
+            "bottleneck": 14,
             "bidir": true,
             "distance_km": 12.324686271921106
+          },
+          {
+            "pubkey": "473bef142d9297cdbaa6ecad0a5c5a1ed144e3b97dd33d2f686da11d1dbe052c",
+            "name": "NO-3185 LB3SA",
+            "role": "repeater",
+            "lat": 59.38963,
+            "lon": 10.39839,
+            "we_hear": 9,
+            "they_hear": 40,
+            "bottleneck": 9,
+            "bidir": true,
+            "distance_km": 42.28026940515015
           },
           {
             "pubkey": "c285c329d5a10334bd6d2728d871612382a5a7d1de1af08a1bba9f9658cddebf",
@@ -136,7 +160,7 @@
             "lat": 59.279749,
             "lon": 10.246726,
             "we_hear": 6,
-            "they_hear": 403,
+            "they_hear": 451,
             "bottleneck": 6,
             "bidir": true,
             "distance_km": 51.96178003956973
@@ -147,35 +171,11 @@
             "role": "repeater",
             "lat": 59.275635,
             "lon": 10.972886,
-            "we_hear": 23,
+            "we_hear": 18,
             "they_hear": 6,
             "bottleneck": 6,
             "bidir": true,
             "distance_km": 14.566913225948912
-          },
-          {
-            "pubkey": "fe3ef66e61c788f37f7ed6297dbe305df90663aab33f312f564c36c2d9952674",
-            "name": "NO-3216 Hjertåstoppen",
-            "role": "repeater",
-            "lat": 59.164016,
-            "lon": 10.226473,
-            "we_hear": 9,
-            "they_hear": 5,
-            "bottleneck": 5,
-            "bidir": true,
-            "distance_km": 57.101583329735924
-          },
-          {
-            "pubkey": "e000baac4e0f4f05f99c37db7b354e7706325e01824e48a91f08fc435e4a11ec",
-            "name": "NO-1643 Rørfjell☀️",
-            "role": "repeater",
-            "lat": 59.297793,
-            "lon": 10.832357,
-            "we_hear": 3,
-            "they_hear": 22,
-            "bottleneck": 3,
-            "bidir": true,
-            "distance_km": 19.574353721005636
           },
           {
             "pubkey": "6f831b7419a5d64dd150efb683472419da9cdcc35cc37e8f9f4a73f666f74768",
@@ -184,22 +184,22 @@
             "lat": 59.271982,
             "lon": 10.404298,
             "we_hear": 2,
-            "they_hear": 6,
+            "they_hear": 5,
             "bottleneck": 2,
             "bidir": true,
             "distance_km": 43.46134546216899
           },
           {
-            "pubkey": "2357e6524aba123c7da675da5cd28234fdf73173732fb26ec15a54a35dfbad4d",
-            "name": "NO-3140 Vardås ☀️",
+            "pubkey": "e000baac4e0f4f05f99c37db7b354e7706325e01824e48a91f08fc435e4a11ec",
+            "name": "NO-1643 Rørfjell☀️",
             "role": "repeater",
-            "lat": 59.204903,
-            "lon": 10.427008,
-            "we_hear": 4,
-            "they_hear": 2,
-            "bottleneck": 2,
+            "lat": 59.297793,
+            "lon": 10.832357,
+            "we_hear": 1,
+            "they_hear": 18,
+            "bottleneck": 1,
             "bidir": true,
-            "distance_km": 44.823770610075705
+            "distance_km": 19.574353721005636
           },
           {
             "pubkey": "596fec30bdf883335a5c91f87e4dffde5ca9d2ed32cf8b26fba0e4c100ac02ac",
@@ -208,7 +208,7 @@
             "lat": 59.11214,
             "lon": 9.45159,
             "we_hear": 0,
-            "they_hear": 133,
+            "they_hear": 166,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 100.53260507266829
@@ -219,7 +219,7 @@
             "role": "repeater",
             "lat": 59.303795,
             "lon": 10.979872,
-            "we_hear": 70,
+            "we_hear": 80,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -232,10 +232,22 @@
             "lat": null,
             "lon": null,
             "we_hear": 0,
-            "they_hear": 56,
+            "they_hear": 42,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": null
+          },
+          {
+            "pubkey": "f6f40a517d78f601010b1323e99106b76ad90f64daaa49727fea7071864ffe74",
+            "name": "NO-3086 Kleiverud",
+            "role": "repeater",
+            "lat": 59.51184,
+            "lon": 10.28239,
+            "we_hear": 41,
+            "they_hear": 0,
+            "bottleneck": 0,
+            "bidir": false,
+            "distance_km": 51.1028691837078
           },
           {
             "pubkey": "0d2f2803b05ed061901e37f1a6402aa95084350492d8ebd00380115a592e89df",
@@ -243,7 +255,7 @@
             "role": "repeater",
             "lat": 59.227039,
             "lon": 10.96204,
-            "we_hear": 39,
+            "we_hear": 38,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -255,35 +267,11 @@
             "role": "repeater",
             "lat": 59.122866,
             "lon": 10.245493,
-            "we_hear": 31,
-            "they_hear": 0,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 58.189143991843295
-          },
-          {
-            "pubkey": "f6f40a517d78f601010b1323e99106b76ad90f64daaa49727fea7071864ffe74",
-            "name": "NO-3086 Kleiverud",
-            "role": "repeater",
-            "lat": 59.51184,
-            "lon": 10.28239,
             "we_hear": 30,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
-            "distance_km": 51.1028691837078
-          },
-          {
-            "pubkey": "473bef142d9297cdbaa6ecad0a5c5a1ed144e3b97dd33d2f686da11d1dbe052c",
-            "name": "NO-3185 LB3SA",
-            "role": "repeater",
-            "lat": 59.38963,
-            "lon": 10.39839,
-            "we_hear": 9,
-            "they_hear": 0,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 42.28026940515015
+            "distance_km": 58.189143991843295
           },
           {
             "pubkey": "c615b2b11d1e749d380dabdfb07f5b963eff9dcb3a9c81f5b7c1723ca261a992",
@@ -292,14 +280,14 @@
             "lat": 59.494475,
             "lon": 10.85125,
             "we_hear": 0,
-            "they_hear": 7,
+            "they_hear": 17,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 21.36250987868757
           }
         ]
       },
-      "checked_at": "2026-12-22T08:58:18.421746+00:00"
+      "checked_at": "2026-12-22T16:50:50.515409+00:00"
     },
     "5f94": {
       "name": "NO-1667 Nylendeskogen",
@@ -317,18 +305,18 @@
         },
         "window": {
           "days": 1,
-          "since": "2026-12-21T08:58:22Z"
+          "since": "2026-12-21T16:50:53Z"
         },
         "reliable_tokens": [
           "5F94",
           "5F94A6"
         ],
         "importance": {
-          "neighbor_degree": 14,
-          "degree_rank": 57,
-          "nodes_with_edges": 787,
-          "relay_observations": 1076,
-          "bidirectional_links": 10,
+          "neighbor_degree": 15,
+          "degree_rank": 54,
+          "nodes_with_edges": 806,
+          "relay_observations": 1137,
+          "bidirectional_links": 13,
           "direct_observers": 2
         },
         "direct_observers": [
@@ -358,9 +346,9 @@
             "role": "repeater",
             "lat": 59.63069,
             "lon": 10.52448,
-            "we_hear": 82,
-            "they_hear": 107,
-            "bottleneck": 82,
+            "we_hear": 117,
+            "they_hear": 128,
+            "bottleneck": 117,
             "bidir": true,
             "distance_km": 44.647535837104115
           },
@@ -368,13 +356,13 @@
             "pubkey": "1b7832a1779d2c6c83ff472a0820d9818898634af050cdbab8c9b28211468df2",
             "name": "NO-3243 Vardås",
             "role": "repeater",
-            "lat": 59.234472,
-            "lon": 10.082282,
-            "we_hear": 70,
-            "they_hear": 320,
-            "bottleneck": 70,
+            "lat": 59.234493,
+            "lon": 10.082245,
+            "we_hear": 93,
+            "they_hear": 316,
+            "bottleneck": 93,
             "bidir": true,
-            "distance_km": 50.57077411218305
+            "distance_km": 50.57252095146709
           },
           {
             "pubkey": "f6f40a517d78f601010b1323e99106b76ad90f64daaa49727fea7071864ffe74",
@@ -382,23 +370,23 @@
             "role": "repeater",
             "lat": 59.51184,
             "lon": 10.28239,
-            "we_hear": 38,
-            "they_hear": 129,
-            "bottleneck": 38,
+            "we_hear": 44,
+            "they_hear": 145,
+            "bottleneck": 44,
             "bidir": true,
             "distance_km": 45.36774604163735
           },
           {
-            "pubkey": "bb3bc64f66f125e506f2558b455cc2dee14f0a6b87c28847920f02b327c58110",
-            "name": "Tyriåsen Solar",
+            "pubkey": "d0d303ba499dd89acdd65c030e02c7808cc53e35239115f0592670827ffaa6df",
+            "name": "NO-3243 Farmenrøysa",
             "role": "repeater",
-            "lat": 59.353599,
-            "lon": 9.990799,
-            "we_hear": 29,
-            "they_hear": 50,
-            "bottleneck": 29,
+            "lat": 59.233395,
+            "lon": 10.024039,
+            "we_hear": 21,
+            "they_hear": 71,
+            "bottleneck": 21,
             "bidir": true,
-            "distance_km": 55.55253523635443
+            "distance_km": 53.867454702528946
           },
           {
             "pubkey": "0e76442b9f2aa9db827fa35ebb052468c45d3338c553b2e8d9d07362030a9ed9",
@@ -407,22 +395,34 @@
             "lat": 59.373198,
             "lon": 11.144251,
             "we_hear": 20,
-            "they_hear": 53,
+            "they_hear": 50,
             "bottleneck": 20,
             "bidir": true,
             "distance_km": 13.293503907647272
           },
           {
-            "pubkey": "d0d303ba499dd89acdd65c030e02c7808cc53e35239115f0592670827ffaa6df",
-            "name": "NO-3243 Farmenrøysa",
+            "pubkey": "7670f60e0fc10b1cca7ec50514c21065617dd33b972426c979ccfbc45fa83983",
+            "name": "NO-3124 Husvik Solar",
             "role": "repeater",
-            "lat": 59.233395,
-            "lon": 10.024039,
+            "lat": 59.250546,
+            "lon": 10.470672,
             "we_hear": 18,
-            "they_hear": 52,
+            "they_hear": 65,
             "bottleneck": 18,
             "bidir": true,
-            "distance_km": 53.867454702528946
+            "distance_km": 28.48501375420827
+          },
+          {
+            "pubkey": "bb3bc64f66f125e506f2558b455cc2dee14f0a6b87c28847920f02b327c58110",
+            "name": "Tyriåsen Solar",
+            "role": "repeater",
+            "lat": 59.353599,
+            "lon": 9.990799,
+            "we_hear": 14,
+            "they_hear": 55,
+            "bottleneck": 14,
+            "bidir": true,
+            "distance_km": 55.55253523635443
           },
           {
             "pubkey": "9d754943d5c91e6f3361fa0b2479cde38889e9302c30fd3f97fa2ed9b5a6102c",
@@ -431,7 +431,7 @@
             "lat": 59.48362,
             "lon": 10.65856,
             "we_hear": 8,
-            "they_hear": 43,
+            "they_hear": 50,
             "bottleneck": 8,
             "bidir": true,
             "distance_km": 27.011781161791827
@@ -443,10 +443,22 @@
             "lat": 59.164016,
             "lon": 10.226473,
             "we_hear": 4,
-            "they_hear": 47,
+            "they_hear": 68,
             "bottleneck": 4,
             "bidir": true,
             "distance_km": 44.4685003887902
+          },
+          {
+            "pubkey": "de764baa76d5dfb7f2723f71bbaf1e9c62c8a75bb6b1bd0777ed8d799370e727",
+            "name": "NO-Wildcard2",
+            "role": "repeater",
+            "lat": 59.449987,
+            "lon": 10.817344,
+            "we_hear": 245,
+            "they_hear": 1,
+            "bottleneck": 1,
+            "bidir": true,
+            "distance_km": 18.934606856685814
           },
           {
             "pubkey": "e000baac4e0f4f05f99c37db7b354e7706325e01824e48a91f08fc435e4a11ec",
@@ -455,10 +467,22 @@
             "lat": 59.297793,
             "lon": 10.832357,
             "we_hear": 1,
-            "they_hear": 73,
+            "they_hear": 52,
             "bottleneck": 1,
             "bidir": true,
             "distance_km": 7.461453100884205
+          },
+          {
+            "pubkey": "72abd5159aaf27bc7383f1297b5bd59e717a45535b7f1865ac32d882652c5198",
+            "name": "NO-1667 Nylende ☀️",
+            "role": "repeater",
+            "lat": 59.303795,
+            "lon": 10.979872,
+            "we_hear": 6,
+            "they_hear": 1,
+            "bottleneck": 1,
+            "bidir": true,
+            "distance_km": 1.1922440466300228
           },
           {
             "pubkey": "9e11aa29b4fcde978414438c206d891826f464fd5c3c76016259e82b08426e71",
@@ -473,24 +497,12 @@
             "distance_km": 21.609707533516755
           },
           {
-            "pubkey": "de764baa76d5dfb7f2723f71bbaf1e9c62c8a75bb6b1bd0777ed8d799370e727",
-            "name": "NO-Wildcard2",
-            "role": "repeater",
-            "lat": 59.449987,
-            "lon": 10.817344,
-            "we_hear": 261,
-            "they_hear": 0,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 18.934606856685814
-          },
-          {
             "pubkey": "4dff5a7b411b594c4bca532c4861265844de7e4bf5c7bfb8bde6a1e3c6cb55b1",
             "name": "NO-1352 Kolsåstoppen",
             "role": "repeater",
             "lat": 59.919979,
             "lon": 10.517537,
-            "we_hear": 243,
+            "we_hear": 282,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -502,7 +514,7 @@
             "role": "repeater",
             "lat": 59.96332,
             "lon": 10.66399,
-            "we_hear": 172,
+            "we_hear": 173,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -515,34 +527,10 @@
             "lat": 59.332949,
             "lon": 10.941655,
             "we_hear": 0,
-            "they_hear": 75,
+            "they_hear": 83,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 4.199019693510443
-          },
-          {
-            "pubkey": "7670f60e0fc10b1cca7ec50514c21065617dd33b972426c979ccfbc45fa83983",
-            "name": "NO-3124 Husvik Solar",
-            "role": "repeater",
-            "lat": 59.250546,
-            "lon": 10.470672,
-            "we_hear": 0,
-            "they_hear": 60,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 28.48501375420827
-          },
-          {
-            "pubkey": "72abd5159aaf27bc7383f1297b5bd59e717a45535b7f1865ac32d882652c5198",
-            "name": "NO-1667 Nylende ☀️",
-            "role": "repeater",
-            "lat": 59.303795,
-            "lon": 10.979872,
-            "we_hear": 49,
-            "they_hear": 0,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 1.1922440466300228
           },
           {
             "pubkey": "c615b2b11d1e749d380dabdfb07f5b963eff9dcb3a9c81f5b7c1723ca261a992",
@@ -562,7 +550,7 @@
             "role": "repeater",
             "lat": 59.24008,
             "lon": 10.912867,
-            "we_hear": 33,
+            "we_hear": 38,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -575,22 +563,10 @@
             "lat": 59.38963,
             "lon": 10.39839,
             "we_hear": 0,
-            "they_hear": 22,
+            "they_hear": 25,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 33.67261701342515
-          },
-          {
-            "pubkey": "974809956c08265b6d1845eb1b7014a4edee1d2aedba826453a8e9a83baf9f8d",
-            "name": "NO-1640 Grimstad",
-            "role": "repeater",
-            "lat": 59.36461,
-            "lon": 10.81272,
-            "we_hear": 0,
-            "they_hear": 21,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 11.404550736699186
           },
           {
             "pubkey": "6f831b7419a5d64dd150efb683472419da9cdcc35cc37e8f9f4a73f666f74768",
@@ -599,10 +575,22 @@
             "lat": 59.271982,
             "lon": 10.404298,
             "we_hear": 0,
-            "they_hear": 16,
+            "they_hear": 12,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 31.89615963455162
+          },
+          {
+            "pubkey": "974809956c08265b6d1845eb1b7014a4edee1d2aedba826453a8e9a83baf9f8d",
+            "name": "NO-1640 Grimstad",
+            "role": "repeater",
+            "lat": 59.36461,
+            "lon": 10.81272,
+            "we_hear": 0,
+            "they_hear": 9,
+            "bottleneck": 0,
+            "bidir": false,
+            "distance_km": 11.404550736699186
           },
           {
             "pubkey": "725c416c7968ce6fdfbef5483eeffbc956edcaf3457ecd3373e1cf27fdeabe44",
@@ -617,20 +605,20 @@
             "distance_km": null
           },
           {
-            "pubkey": "2357e6524aba123c7da675da5cd28234fdf73173732fb26ec15a54a35dfbad4d",
-            "name": "NO-3140 Vardås ☀️",
+            "pubkey": "4795fae975c435661ee1157608bdef7ed87c888484b51026d7cf00ab6e6c8d84",
+            "name": "NO-3232 Skolmar",
             "role": "repeater",
-            "lat": 59.204903,
-            "lon": 10.427008,
-            "we_hear": 0,
-            "they_hear": 2,
+            "lat": 59.1304,
+            "lon": 10.15396,
+            "we_hear": 5,
+            "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
-            "distance_km": 32.185044535659266
+            "distance_km": 49.668905581675986
           }
         ]
       },
-      "checked_at": "2026-12-22T08:58:22.566578+00:00"
+      "checked_at": "2026-12-22T16:50:54.074488+00:00"
     },
     "72ab": {
       "name": "NO-1667 Nylende",
@@ -648,7 +636,7 @@
         },
         "window": {
           "days": 1,
-          "since": "2026-12-21T08:58:26Z"
+          "since": "2026-12-21T16:50:57Z"
         },
         "reliable_tokens": [
           "72AB",
@@ -656,14 +644,26 @@
         ],
         "importance": {
           "neighbor_degree": 4,
-          "degree_rank": 221,
-          "nodes_with_edges": 787,
-          "relay_observations": 39,
+          "degree_rank": 230,
+          "nodes_with_edges": 806,
+          "relay_observations": 31,
           "bidirectional_links": 0,
           "direct_observers": 0
         },
         "direct_observers": [],
         "links": [
+          {
+            "pubkey": "78109e34ab09bb365b955be58af41c8af54907f38765530ddcd0e2989ea7088a",
+            "name": "NO-1640 Gylleraas ☀",
+            "role": "repeater",
+            "lat": 59.332949,
+            "lon": 10.941655,
+            "we_hear": 0,
+            "they_hear": 23,
+            "bottleneck": 0,
+            "bidir": false,
+            "distance_km": 3.9001372495029036
+          },
           {
             "pubkey": "0e76442b9f2aa9db827fa35ebb052468c45d3338c553b2e8d9d07362030a9ed9",
             "name": "NO-1708 Buraasen ☀️",
@@ -671,7 +671,7 @@
             "lat": 59.373198,
             "lon": 11.144251,
             "we_hear": 0,
-            "they_hear": 25,
+            "they_hear": 8,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 12.101269156920866
@@ -682,15 +682,15 @@
             "role": "repeater",
             "lat": 59.296912,
             "lon": 10.963769,
-            "we_hear": 0,
-            "they_hear": 14,
+            "we_hear": 1,
+            "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 1.1922440466300228
           }
         ]
       },
-      "checked_at": "2026-12-22T08:58:26.342350+00:00"
+      "checked_at": "2026-12-22T16:50:58.163230+00:00"
     },
     "d4ea": {
       "name": "NO-1765 Vammen",
@@ -708,7 +708,7 @@
         },
         "window": {
           "days": 1,
-          "since": "2026-12-21T08:58:29Z"
+          "since": "2026-12-21T16:51:01Z"
         },
         "reliable_tokens": [
           "D4EA",
@@ -716,8 +716,8 @@
         ],
         "importance": {
           "neighbor_degree": 4,
-          "degree_rank": 221,
-          "nodes_with_edges": 787,
+          "degree_rank": 230,
+          "nodes_with_edges": 806,
           "relay_observations": 2,
           "bidirectional_links": 0,
           "direct_observers": 0
@@ -740,17 +740,17 @@
             "pubkey": "1b7832a1779d2c6c83ff472a0820d9818898634af050cdbab8c9b28211468df2",
             "name": "NO-3243 Vardås",
             "role": "repeater",
-            "lat": 59.234472,
-            "lon": 10.082282,
+            "lat": 59.234493,
+            "lon": 10.082245,
             "we_hear": 0,
             "they_hear": 2,
             "bottleneck": 0,
             "bidir": false,
-            "distance_km": 88.17388155525657
+            "distance_km": 88.17677049442031
           }
         ]
       },
-      "checked_at": "2026-12-22T08:58:30.118666+00:00"
+      "checked_at": "2026-12-22T16:51:01.727463+00:00"
     },
     "7810": {
       "name": "NO-1640 Gylleraas",
@@ -768,7 +768,7 @@
         },
         "window": {
           "days": 1,
-          "since": "2026-12-21T08:58:33Z"
+          "since": "2026-12-21T16:51:05Z"
         },
         "reliable_tokens": [
           "7810",
@@ -776,9 +776,9 @@
         ],
         "importance": {
           "neighbor_degree": 14,
-          "degree_rank": 57,
-          "nodes_with_edges": 787,
-          "relay_observations": 451,
+          "degree_rank": 62,
+          "nodes_with_edges": 806,
+          "relay_observations": 965,
           "bidirectional_links": 11,
           "direct_observers": 1
         },
@@ -786,8 +786,8 @@
           {
             "pubkey": "725c416c7968ce6fdfbef5483eeffbc956edcaf3457ecd3373e1cf27fdeabe44",
             "name": "unicus",
-            "count": 23,
-            "avg_snr": -10.597826086956522,
+            "count": 16,
+            "avg_snr": -10.84375,
             "lat": null,
             "lon": null,
             "distance_km": null
@@ -798,37 +798,13 @@
             "pubkey": "1b7832a1779d2c6c83ff472a0820d9818898634af050cdbab8c9b28211468df2",
             "name": "NO-3243 Vardås",
             "role": "repeater",
-            "lat": 59.234472,
-            "lon": 10.082282,
-            "we_hear": 69,
-            "they_hear": 106,
-            "bottleneck": 69,
+            "lat": 59.234493,
+            "lon": 10.082245,
+            "we_hear": 101,
+            "they_hear": 116,
+            "bottleneck": 101,
             "bidir": true,
-            "distance_km": 50.0226079817372
-          },
-          {
-            "pubkey": "7670f60e0fc10b1cca7ec50514c21065617dd33b972426c979ccfbc45fa83983",
-            "name": "NO-3124 Husvik Solar",
-            "role": "repeater",
-            "lat": 59.250546,
-            "lon": 10.470672,
-            "we_hear": 30,
-            "they_hear": 153,
-            "bottleneck": 30,
-            "bidir": true,
-            "distance_km": 28.270106501649703
-          },
-          {
-            "pubkey": "d0d303ba499dd89acdd65c030e02c7808cc53e35239115f0592670827ffaa6df",
-            "name": "NO-3243 Farmenrøysa",
-            "role": "repeater",
-            "lat": 59.233395,
-            "lon": 10.024039,
-            "we_hear": 22,
-            "they_hear": 35,
-            "bottleneck": 22,
-            "bidir": true,
-            "distance_km": 53.28080779612169
+            "distance_km": 50.024132702680824
           },
           {
             "pubkey": "473bef142d9297cdbaa6ecad0a5c5a1ed144e3b97dd33d2f686da11d1dbe052c",
@@ -836,35 +812,23 @@
             "role": "repeater",
             "lat": 59.38963,
             "lon": 10.39839,
-            "we_hear": 42,
-            "they_hear": 21,
-            "bottleneck": 21,
+            "we_hear": 70,
+            "they_hear": 180,
+            "bottleneck": 70,
             "bidir": true,
             "distance_km": 31.423900680102676
           },
           {
-            "pubkey": "bb3bc64f66f125e506f2558b455cc2dee14f0a6b87c28847920f02b327c58110",
-            "name": "Tyriåsen Solar",
+            "pubkey": "7670f60e0fc10b1cca7ec50514c21065617dd33b972426c979ccfbc45fa83983",
+            "name": "NO-3124 Husvik Solar",
             "role": "repeater",
-            "lat": 59.353599,
-            "lon": 9.990799,
-            "we_hear": 34,
-            "they_hear": 20,
-            "bottleneck": 20,
+            "lat": 59.250546,
+            "lon": 10.470672,
+            "we_hear": 31,
+            "they_hear": 243,
+            "bottleneck": 31,
             "bidir": true,
-            "distance_km": 53.95962568825888
-          },
-          {
-            "pubkey": "c465da2fa9f47c7d08f606592d9de676e946ae478debf041806671049d0bf7cb",
-            "name": "NO-Wildcard1",
-            "role": "repeater",
-            "lat": 59.085528,
-            "lon": 10.82969,
-            "we_hear": 11,
-            "they_hear": 11,
-            "bottleneck": 11,
-            "bidir": true,
-            "distance_km": 28.240480494303487
+            "distance_km": 28.270106501649703
           },
           {
             "pubkey": "fe3ef66e61c788f37f7ed6297dbe305df90663aab33f312f564c36c2d9952674",
@@ -872,11 +836,35 @@
             "role": "repeater",
             "lat": 59.164016,
             "lon": 10.226473,
-            "we_hear": 27,
-            "they_hear": 8,
-            "bottleneck": 8,
+            "we_hear": 30,
+            "they_hear": 93,
+            "bottleneck": 30,
             "bidir": true,
             "distance_km": 44.791114371807275
+          },
+          {
+            "pubkey": "d0d303ba499dd89acdd65c030e02c7808cc53e35239115f0592670827ffaa6df",
+            "name": "NO-3243 Farmenrøysa",
+            "role": "repeater",
+            "lat": 59.233395,
+            "lon": 10.024039,
+            "we_hear": 28,
+            "they_hear": 189,
+            "bottleneck": 28,
+            "bidir": true,
+            "distance_km": 53.28080779612169
+          },
+          {
+            "pubkey": "bb3bc64f66f125e506f2558b455cc2dee14f0a6b87c28847920f02b327c58110",
+            "name": "Tyriåsen Solar",
+            "role": "repeater",
+            "lat": 59.353599,
+            "lon": 9.990799,
+            "we_hear": 17,
+            "they_hear": 17,
+            "bottleneck": 17,
+            "bidir": true,
+            "distance_km": 53.95962568825888
           },
           {
             "pubkey": "0e76442b9f2aa9db827fa35ebb052468c45d3338c553b2e8d9d07362030a9ed9",
@@ -884,9 +872,9 @@
             "role": "repeater",
             "lat": 59.373198,
             "lon": 11.144251,
-            "we_hear": 23,
-            "they_hear": 7,
-            "bottleneck": 7,
+            "we_hear": 96,
+            "they_hear": 14,
+            "bottleneck": 14,
             "bidir": true,
             "distance_km": 12.324686271921106
           },
@@ -896,11 +884,23 @@
             "role": "repeater",
             "lat": 59.51184,
             "lon": 10.28239,
-            "we_hear": 3,
-            "they_hear": 62,
-            "bottleneck": 3,
+            "we_hear": 14,
+            "they_hear": 83,
+            "bottleneck": 14,
             "bidir": true,
             "distance_km": 42.26491930195957
+          },
+          {
+            "pubkey": "c465da2fa9f47c7d08f606592d9de676e946ae478debf041806671049d0bf7cb",
+            "name": "NO-Wildcard1",
+            "role": "repeater",
+            "lat": 59.085528,
+            "lon": 10.82969,
+            "we_hear": 10,
+            "they_hear": 11,
+            "bottleneck": 10,
+            "bidir": true,
+            "distance_km": 28.240480494303487
           },
           {
             "pubkey": "6f831b7419a5d64dd150efb683472419da9cdcc35cc37e8f9f4a73f666f74768",
@@ -915,16 +915,16 @@
             "distance_km": 31.247578229590495
           },
           {
-            "pubkey": "e000baac4e0f4f05f99c37db7b354e7706325e01824e48a91f08fc435e4a11ec",
-            "name": "NO-1643 Rørfjell☀️",
+            "pubkey": "9d754943d5c91e6f3361fa0b2479cde38889e9302c30fd3f97fa2ed9b5a6102c",
+            "name": "NO-1514 Moss / Reneflot",
             "role": "repeater",
-            "lat": 59.297793,
-            "lon": 10.832357,
-            "we_hear": 1,
-            "they_hear": 3,
+            "lat": 59.48362,
+            "lon": 10.65856,
+            "we_hear": 23,
+            "they_hear": 1,
             "bottleneck": 1,
             "bidir": true,
-            "distance_km": 7.331209469953035
+            "distance_km": 23.180422312290233
           },
           {
             "pubkey": "5f94a6973c2d40dfc1055182e8c86a3a5db63ea583c9d1279d01e97a0553b69b",
@@ -932,7 +932,7 @@
             "role": "repeater",
             "lat": 59.296912,
             "lon": 10.963769,
-            "we_hear": 75,
+            "we_hear": 83,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
@@ -951,16 +951,16 @@
             "distance_km": 8.112788483025106
           },
           {
-            "pubkey": "725c416c7968ce6fdfbef5483eeffbc956edcaf3457ecd3373e1cf27fdeabe44",
-            "name": "unicus",
-            "role": "observer",
-            "lat": null,
-            "lon": null,
-            "we_hear": 0,
-            "they_hear": 23,
+            "pubkey": "72abd5159aaf27bc7383f1297b5bd59e717a45535b7f1865ac32d882652c5198",
+            "name": "NO-1667 Nylende ☀️",
+            "role": "repeater",
+            "lat": 59.303795,
+            "lon": 10.979872,
+            "we_hear": 24,
+            "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
-            "distance_km": null
+            "distance_km": 3.9001372495029036
           },
           {
             "pubkey": "1f90d0e15da1643c3ed3ab5ddf0cec84823a394235af09befe190214f4bf3567",
@@ -968,35 +968,23 @@
             "role": "repeater",
             "lat": 59.24008,
             "lon": 10.912867,
-            "we_hear": 18,
+            "we_hear": 19,
             "they_hear": 0,
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 10.45518466629583
           },
           {
-            "pubkey": "9d754943d5c91e6f3361fa0b2479cde38889e9302c30fd3f97fa2ed9b5a6102c",
-            "name": "NO-1514 Moss / Reneflot",
-            "role": "repeater",
-            "lat": 59.48362,
-            "lon": 10.65856,
-            "we_hear": 11,
-            "they_hear": 0,
+            "pubkey": "725c416c7968ce6fdfbef5483eeffbc956edcaf3457ecd3373e1cf27fdeabe44",
+            "name": "unicus",
+            "role": "observer",
+            "lat": null,
+            "lon": null,
+            "we_hear": 0,
+            "they_hear": 16,
             "bottleneck": 0,
             "bidir": false,
-            "distance_km": 23.180422312290233
-          },
-          {
-            "pubkey": "72abd5159aaf27bc7383f1297b5bd59e717a45535b7f1865ac32d882652c5198",
-            "name": "NO-1667 Nylende ☀️",
-            "role": "repeater",
-            "lat": 59.303795,
-            "lon": 10.979872,
-            "we_hear": 1,
-            "they_hear": 0,
-            "bottleneck": 0,
-            "bidir": false,
-            "distance_km": 3.9001372495029036
+            "distance_km": null
           },
           {
             "pubkey": "9e11aa29b4fcde978414438c206d891826f464fd5c3c76016259e82b08426e71",
@@ -1009,10 +997,22 @@
             "bottleneck": 0,
             "bidir": false,
             "distance_km": 18.007983122376995
+          },
+          {
+            "pubkey": "e000baac4e0f4f05f99c37db7b354e7706325e01824e48a91f08fc435e4a11ec",
+            "name": "NO-1643 Rørfjell☀️",
+            "role": "repeater",
+            "lat": 59.297793,
+            "lon": 10.832357,
+            "we_hear": 1,
+            "they_hear": 0,
+            "bottleneck": 0,
+            "bidir": false,
+            "distance_km": 7.331209469953035
           }
         ]
       },
-      "checked_at": "2026-12-22T08:58:33.902616+00:00"
+      "checked_at": "2026-12-22T16:51:05.325368+00:00"
     }
   }
 }
